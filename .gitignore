@@ -77,3 +77,13 @@ jspm_packages/
 
 # DynamoDB Local files
 .dynamodb/
+
+# SQLite Database
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+server/database.sqlite
+
+# Uploads (keep directory but not files)
+server/uploads/*
+!server/uploads/.gitkeep
